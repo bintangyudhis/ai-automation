@@ -20,7 +20,7 @@ Otomasi dan scraping adalah area yang paling mudah melanggar aturan:
 scraper yang mengabaikan robots.txt, workflow yang menyimpan token di
 dalam JSON, dan agen yang mengarang hasil agar terlihat selesai. Repo
 ini layak karena sumber utamanya lolos verifikasi langsung lewat API
-GitHub pada 13 Des 2026: 24 repo terverifikasi ada, tidak archived,
+GitHub pada 13 Des 2026: 26 repo terverifikasi ada, tidak archived,
 lisensi jelas, dan push terakhir kurang dari 12 bulan. Lima contoh di
 repo ini dijalankan sungguhan dan angkanya tercatat di `TESTED.md`,
 bukan angka karangan. Yang tidak bisa dites di VM ini diberi label
